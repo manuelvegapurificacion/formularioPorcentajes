@@ -1,0 +1,179 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+body {
+  font-family: 'Segoe UI';
+  background-color: #fce9bb;
+  color: #333;
+  padding: 2%;
+}
+
+header {
+  text-align: center;
+  background-color: #e0c097;
+  color: #3e2f1c;
+  padding: 4% 2%;
+  margin-bottom: 2%;
+  display: block;
+}
+
+header h1 {
+  font-size: 250%;
+  margin-bottom: 1%;
+}
+
+header p {
+  font-size: 120%;
+}
+
+nav {
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+  width: 100%;
+}
+
+nav a {
+  text-decoration: none;
+  color: #5c4427;
+  margin: 0% 0.1%;
+  transition: color 0.3s ease;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: #a65c2a;
+}
+
+section {
+  background-color: #edd395;
+  padding: 2.5%;
+  margin-bottom: 2.5%;
+  display: inline-block;
+}
+
+h2 {
+  color: #4d3523;
+  margin-bottom: 0.5%;
+}
+
+h3 {
+  margin-top: 2%;
+  color: #4d3523;
+}
+
+ul {
+  margin-top: 1.5%;
+  margin-left: 2%;
+}
+
+li {
+  margin-bottom: 1%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2%;
+}
+
+th, td {
+  padding: 1.2%;
+  border: 0.1% solid #ff9595;
+  text-align: left;
+}
+
+th {
+  background-color: #ad9c73;
+  color: #3e2f1c;
+}
+
+tr {
+  background-color: #fce6b5;
+}
+
+form p {
+  margin-bottom: 1.5%;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+  padding: 0.8%;
+  width: 100%;
+  max-width: 1875%;
+  margin-top: 0.5%;
+  border: 0.1% solid #aaa;
+  color: blue;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 0.8%;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 1% 2%;
+  background-color: #a65c2a;
+  color: #fff;
+  margin-right: 1%;
+  width: 100%;
+  max-width: 1875%;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #85461f;
+}
+
+footer {
+  text-align: center;
+  font-size: 90%;
+  color: #666;
+  margin-top: 2%;
+  margin-bottom: 2%;
+  padding-top: 1%;
+  position: sticky;
+  bottom: 0;
+}
+
+hr {
+  border: none;
+  height: 1%;
+  background-color: #ccc;
+  margin: 1.5% 0%;
+}
+
+img {
+  width: 100%;
+  border: 0.3% solid;
+}
+
+p{
+  padding-top: 1%;
+}
+
+.negrita{
+  font-weight: bold;
+}
+
+#lateral{
+  width: 20%;
+  flex-direction: column;
+}
+
+#encuesta{
+  flex: 1;
+}
+
+main{
+  background-color: #bca775;
+  padding-left: 0.5%;
+  padding-right: 0.5%;
+  padding-top: 0.5%;
+  display: flex;
+  align-items: stretch;
+}
