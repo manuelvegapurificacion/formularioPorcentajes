@@ -1,0 +1,3 @@
+1.- Comprobar las medidas antes y después usando las herramientas de inspeccionar elemento.
+
+2.- Cuanto menor sea la resolución (sobre todo en móvil), más estrecha se ve la página y resulta casi ilegible debido al poco espacio entre texto. Esto también causa que la sección lateral de la página incremente considerablemente en tamaño debido a que el texto no tiene espacio para extenderse horizontalmente, dejando bastante espacio en blanco a la derecha y haciendo que la altura de la página se extienda más de la cuenta.
